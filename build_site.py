@@ -7,16 +7,52 @@ DATA_FILE = "data/articles.json"
 OUT_DIR = "public"
 
 CATEGORY_IMAGES = {
-    "Χανιά": "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80",
-    "Κίσσαμος": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
-    "Πλατανιάς": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80",
-    "Αποκόρωνας": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
-    "Κρήτη": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80",
-    "Ελλάδα": "https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=80",
-    "Αστυνομικά": "https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&w=900&q=80",
-    "Πολιτισμός": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80",
-    "Αθλητικά": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80",
-    "Τουριστικά": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80",
+    "Χανιά": [
+        "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Κίσσαμος": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Πλατανιάς": [
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Αποκόρωνας": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Κρήτη": [
+        "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Ελλάδα": [
+        "https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1503152394-c571994fd383?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Αστυνομικά": [
+        "https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Πολιτισμός": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Αθλητικά": [
+        "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Τουριστικά": [
+        "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=900&q=80",
+    ],
 }
 
 CATEGORIES = [
@@ -24,9 +60,13 @@ CATEGORIES = [
     "Κρήτη", "Ελλάδα", "Αστυνομικά", "Πολιτισμός", "Αθλητικά", "Τουριστικά"
 ]
 
-def get_image(art):
+def get_images(art):
     imgs = CATEGORY_IMAGES.get(art.get("category"), CATEGORY_IMAGES["Χανιά"])
-    return imgs[art.get("id", 0) % len(imgs)]
+    fallback = imgs[art.get("id", 0) % len(imgs)] if isinstance(imgs, list) else imgs
+    primary = art.get("image_url", "").strip()
+    if primary.startswith("http"):
+        return primary, fallback
+    return fallback, fallback
 
 def format_date(iso_str):
     try:
@@ -46,7 +86,7 @@ def build():
     os.makedirs(f"{OUT_DIR}/article", exist_ok=True)
 
     for art in articles:
-        img = get_image(art)
+        img, fallback_img = get_images(art)
         safe_title = html.escape(art["title"])
         safe_summary = html.escape(art["summary"])
         date_str = format_date(art.get("published_at", ""))
@@ -73,7 +113,7 @@ def build():
 
   <main class="max-w-3xl mx-auto px-4 py-8">
     <article class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-      <img src="{img}" alt="{safe_title}" class="w-full h-72 object-cover">
+      <img src="{img}" onerror="this.onerror=null;this.src='{fallback_img}';" alt="{safe_title}" class="w-full h-72 object-cover">
       <div class="p-6 md:p-8">
         <div class="flex items-center gap-3 text-xs text-slate-500 mb-3">
           <span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-1 rounded-full">{art["category"]}</span>
@@ -103,14 +143,14 @@ def build():
 
     cards = []
     for art in articles:
-        img = get_image(art)
+        img, fallback_img = get_images(art)
         safe_title = html.escape(art["title"])
         safe_summary = html.escape(art["summary"])
         date_str = format_date(art.get("published_at", ""))
         cards.append(f"""
         <article class="news-card bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition" data-cat="{art["category"]}" data-search="{safe_title.lower()} {safe_summary.lower()}">
-          <a href="article/{art['slug']}.html" class="block overflow-hidden h-48">
-            <img src="{img}" alt="{safe_title}" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+          <a href="article/{art['slug']}.html" class="block overflow-hidden h-48 bg-slate-200">
+            <img src="{img}" onerror="this.onerror=null;this.src='{fallback_img}';" alt="{safe_title}" class="w-full h-full object-cover hover:scale-105 transition duration-300">
           </a>
           <div class="p-5 flex-1 flex flex-col">
             <div class="flex items-center justify-between text-xs text-slate-500 mb-2">

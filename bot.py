@@ -126,6 +126,7 @@ def run():
                     "category": ai_article.category,
                     "source_name": feed_info["name"],
                     "source_url": link,
+                "image_url": extract_image(entry, soup),
                     "published_at": datetime.now().isoformat(),
                 }
                 articles.insert(0, article_record)
