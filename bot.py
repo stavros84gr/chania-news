@@ -94,6 +94,31 @@ def rewrite_with_ai(client: genai.Client, raw_title: str, raw_summary: str) -> R
 
     raise last_error
 
+
+def extract_image(entry, soup):
+    if hasattr(entry, "media_content") and entry.media_content:
+        url = entry.media_content[0].get("url", "")
+        if url.startswith("http"):
+            return url
+    if hasattr(entry, "enclosures") and entry.enclosures:
+        url = entry.enclosures[0].get("href", "")
+        if url.startswith("http"):
+            return url
+    if soup:
+        og = soup.find("meta", property="og:image")
+        if og and og.get("content", "").startswith("http"):
+            return og["content"]
+    return ""
+
+def is_duplicate_topic(new_title, articles, threshold=0.62):
+    from difflib import SequenceMatcher
+    nt = new_title.lower().strip()
+    for art in articles[:50]:
+        ot = art.get("title", "").lower().strip()
+        if SequenceMatcher(None, nt, ot).ratio() >= threshold:
+            return True
+    return False
+
 def run():
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
