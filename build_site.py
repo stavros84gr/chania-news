@@ -1,4 +1,3 @@
-cat << 'EOF' > build_site.py
 import os
 import json
 import html
@@ -192,5 +191,3 @@ def build():
 
 if __name__ == "__main__":
     build()
-EOF
-git add build_site.py && git commit -m "Fix build_site.py image selection" && git push
