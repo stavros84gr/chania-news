@@ -1,3 +1,4 @@
+from difflib import SequenceMatcher
 import os
 import json
 import re
@@ -23,10 +24,15 @@ class RewrittenArticle(BaseModel):
     slug: str = Field(description="URL slug με λατινικούς χαρακτήρες και παύλες, π.χ. troxaio-sta-xania")
 
 RSS_FEEDS = [
-    {"name": "Flashnews", "url": "https://flashnews.gr/feed/"},
-    {"name": "Zarpa News", "url": "https://www.zarpanews.gr/feed/"},
-    {"name": "Χανιώτικα Νέα", "url": "https://www.haniotika-nea.gr/feed/"},
-    {"name": "Αγώνας της Κρήτης", "url": "https://agonaskritis.gr/feed/"},
+    ("Flashnews", "https://flashnews.gr/feed/"),
+    ("Zarpa News", "https://zarpanews.gr/feed/"),
+    ("Χανιώτικα Νέα", "https://www.haniotika-nea.gr/feed/"),
+    ("Αγώνας της Κρήτης", "https://agonaskritis.gr/feed/"),
+    ("Kriti24", "https://www.kriti24.gr/feed/"),
+    ("Παρακρητικά", "https://www.parakritika.gr/feed/"),
+    ("Επαρχίες", "https://eparxies.gr/feed/"),
+    ("ΕΡΤ News", "https://www.ertnews.gr/feed/"),
+    ("Ναυτεμπορική", "https://www.naftemporiki.gr/feed/"),
 ]
 
 DATA_FILE = "data/articles.json"
