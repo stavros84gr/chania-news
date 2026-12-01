@@ -1,3 +1,4 @@
+cat << 'EOF' > build_site.py
 import os
 import json
 import html
@@ -7,22 +8,51 @@ DATA_FILE = "data/articles.json"
 OUT_DIR = "public"
 
 CATEGORY_IMAGES = {
-    "Χανιά": "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80",
-    "Κίσσαμος": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
-    "Πλατανιάς": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80",
-    "Αποκόρωνας": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
-    "Κρήτη": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80",
-    "Ελλάδα": ["https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1503152394-c571994fd383?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80"][art["id"] % 3],
-    "Αστυνομικά": "https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&w=900&q=80",
-    "Πολιτισμός": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80",
-    "Αθλητικά": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80",
-    "Τουριστικά": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80",
+    "Χανιά": [
+        "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Κίσσαμος": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Πλατανιάς": [
+        "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Αποκόρωνας": [
+        "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Κρήτη": [
+        "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Ελλάδα": [
+        "https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1503152394-c571994fd383?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Αστυνομικά": [
+        "https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Πολιτισμός": [
+        "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Αθλητικά": [
+        "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Τουριστικά": [
+        "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=900&q=80",
+    ],
 }
 
 CATEGORIES = [
     "Όλα", "Χανιά", "Κίσσαμος", "Πλατανιάς", "Αποκόρωνας",
     "Κρήτη", "Ελλάδα", "Αστυνομικά", "Πολιτισμός", "Αθλητικά", "Τουριστικά"
 ]
+
+def get_image(art):
+    imgs = CATEGORY_IMAGES.get(art.get("category"), CATEGORY_IMAGES["Χανιά"])
+    return imgs[art.get("id", 0) % len(imgs)]
 
 def format_date(iso_str):
     try:
@@ -41,9 +71,8 @@ def build():
 
     os.makedirs(f"{OUT_DIR}/article", exist_ok=True)
 
-    # 1. Δημιουργία ξεχωριστής σελίδας HTML για κάθε άρθρο
     for art in articles:
-        img = CATEGORY_IMAGES.get(art["category"], CATEGORY_IMAGES["Χανιά"])
+        img = get_image(art)
         safe_title = html.escape(art["title"])
         safe_summary = html.escape(art["summary"])
         date_str = format_date(art.get("published_at", ""))
@@ -93,7 +122,6 @@ def build():
         with open(f"{OUT_DIR}/article/{art['slug']}.html", "w", encoding="utf-8") as af:
             af.write(article_html)
 
-    # 2. Δημιουργία της αρχικής σελίδας (index.html)
     cat_buttons = "\n".join([
         f'<button onclick="filterCat(\'{c}\')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition {"bg-sky-500 text-white" if c == "Όλα" else "bg-blue-900/60 text-sky-100 hover:bg-blue-800"}" data-cat="{c}">{c}</button>'
         for c in CATEGORIES
@@ -101,7 +129,7 @@ def build():
 
     cards = []
     for art in articles:
-        img = CATEGORY_IMAGES.get(art["category"], CATEGORY_IMAGES["Χανιά"])
+        img = get_image(art)
         safe_title = html.escape(art["title"])
         safe_summary = html.escape(art["summary"])
         date_str = format_date(art.get("published_at", ""))
@@ -189,3 +217,5 @@ def build():
 
 if __name__ == "__main__":
     build()
+EOF
+git add build_site.py && git commit -m "Fix build_site.py image selection" && git push
