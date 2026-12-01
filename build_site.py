@@ -1,3 +1,4 @@
+cat << 'EOF' > build_site.py
 import os
 import json
 import html
@@ -24,6 +25,10 @@ CATEGORIES = [
     "Κρήτη", "Ελλάδα", "Αστυνομικά", "Πολιτισμός", "Αθλητικά", "Τουριστικά"
 ]
 
+def get_image(art):
+    imgs = CATEGORY_IMAGES.get(art.get("category"), CATEGORY_IMAGES["Χανιά"])
+    return imgs[art.get("id", 0) % len(imgs)]
+
 def format_date(iso_str):
     try:
         dt = datetime.fromisoformat(iso_str)
@@ -41,9 +46,8 @@ def build():
 
     os.makedirs(f"{OUT_DIR}/article", exist_ok=True)
 
-    # 1. Δημιουργία ξεχωριστής σελίδας HTML για κάθε άρθρο
     for art in articles:
-        img = CATEGORY_IMAGES.get(art["category"], CATEGORY_IMAGES["Χανιά"])
+        img = get_image(art)
         safe_title = html.escape(art["title"])
         safe_summary = html.escape(art["summary"])
         date_str = format_date(art.get("published_at", ""))
@@ -93,7 +97,6 @@ def build():
         with open(f"{OUT_DIR}/article/{art['slug']}.html", "w", encoding="utf-8") as af:
             af.write(article_html)
 
-    # 2. Δημιουργία της αρχικής σελίδας (index.html)
     cat_buttons = "\n".join([
         f'<button onclick="filterCat(\'{c}\')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition {"bg-sky-500 text-white" if c == "Όλα" else "bg-blue-900/60 text-sky-100 hover:bg-blue-800"}" data-cat="{c}">{c}</button>'
         for c in CATEGORIES
@@ -101,7 +104,7 @@ def build():
 
     cards = []
     for art in articles:
-        img = CATEGORY_IMAGES.get(art["category"], CATEGORY_IMAGES["Χανιά"])
+        img = get_image(art)
         safe_title = html.escape(art["title"])
         safe_summary = html.escape(art["summary"])
         date_str = format_date(art.get("published_at", ""))
@@ -189,3 +192,5 @@ def build():
 
 if __name__ == "__main__":
     build()
+EOF
+git add build_site.py && git commit -m "Fix build_site.py image selection" && git push
