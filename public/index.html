@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Χανιά Νέα - Ειδήσεις από τα Χανιά και την Κρήτη</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+  <header class="bg-blue-950 text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 py-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+        <a href="index.html" class="text-3xl font-extrabold tracking-tight">ΧΑΝΙΑ<span class="text-sky-400">ΝΕΑ</span></a>
+        <input type="text" id="searchInput" onkeyup="applyFilters()" placeholder="Αναζήτηση ειδήσεων..." class="bg-blue-900/70 text-white placeholder-sky-300/70 px-4 py-2 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sky-400 w-full md:w-72">
+      </div>
+      <nav class="flex gap-2 overflow-x-auto pb-1 no-scrollbar">
+        <button onclick="filterCat('Όλα')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-sky-500 text-white" data-cat="Όλα">Όλα</button>
+<button onclick="filterCat('Χανιά')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Χανιά">Χανιά</button>
+<button onclick="filterCat('Κίσσαμος')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Κίσσαμος">Κίσσαμος</button>
+<button onclick="filterCat('Πλατανιάς')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Πλατανιάς">Πλατανιάς</button>
+<button onclick="filterCat('Αποκόρωνας')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Αποκόρωνας">Αποκόρωνας</button>
+<button onclick="filterCat('Κρήτη')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Κρήτη">Κρήτη</button>
+<button onclick="filterCat('Ελλάδα')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Ελλάδα">Ελλάδα</button>
+<button onclick="filterCat('Αστυνομικά')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Αστυνομικά">Αστυνομικά</button>
+<button onclick="filterCat('Πολιτισμός')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Πολιτισμός">Πολιτισμός</button>
+<button onclick="filterCat('Αθλητικά')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Αθλητικά">Αθλητικά</button>
+<button onclick="filterCat('Τουριστικά')" class="cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800" data-cat="Τουριστικά">Τουριστικά</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8">
+    <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+        <article class="news-card bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition" data-cat="Ελλάδα" data-search="τα σενάρια στο μαξίμου ενόψει της δίκης των υποκλοπών και του προϋπολογισμού στο προσκήνιο έρχονται πολιτικές εκτιμήσεις και σεναριολογία για το χρονοδιάγραμμα κρίσιμων δικαστικών εξελίξεων και την κοινωνική ένταση.">
+          <a href="article/senaria-sto-maximoy-gia-ti-diki-ton-ypoklopon.html" class="block overflow-hidden h-48">
+            <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=80" alt="Τα σενάρια στο Μαξίμου ενόψει της δίκης των υποκλοπών και του προϋπολογισμού" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+          </a>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+              <span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full">Ελλάδα</span>
+              <span>01/12/2026 • 11:15</span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-900 mb-2 line-clamp-2 hover:text-sky-700">
+              <a href="article/senaria-sto-maximoy-gia-ti-diki-ton-ypoklopon.html">Τα σενάρια στο Μαξίμου ενόψει της δίκης των υποκλοπών και του προϋπολογισμού</a>
+            </h2>
+            <p class="text-sm text-slate-600 line-clamp-3 mb-4 flex-1">Στο προσκήνιο έρχονται πολιτικές εκτιμήσεις και σεναριολογία για το χρονοδιάγραμμα κρίσιμων δικαστικών εξελίξεων και την κοινωνική ένταση.</p>
+            <a href="article/senaria-sto-maximoy-gia-ti-diki-ton-ypoklopon.html" class="text-sm font-semibold text-sky-600 hover:text-sky-800 inline-flex items-center">Διαβάστε περισσότερα →</a>
+          </div>
+        </article>
+
+        <article class="news-card bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition" data-cat="Πολιτισμός" data-search="νσταλγικό ταξίδι: η χρυσή εποχή των μπουζουκιών στη δεκαετία του &#x27;80 μια νοσταλγική αναδρομή στις θρυλικές νύχτες της δεκαετίας του &#x27;80 στα νυχτερινά κέντρα, γεμάτες πολυτέλεια, λουλούδια και έντονα αισθήματα.">
+          <a href="article/i-chrysi-epochi-ton-bouzoukion-sti-dekaetia-tou-80.html" class="block overflow-hidden h-48">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Νσταλγικό ταξίδι: Η χρυσή εποχή των μπουζουκιών στη δεκαετία του &#x27;80" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+          </a>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+              <span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full">Πολιτισμός</span>
+              <span>01/12/2026 • 11:15</span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-900 mb-2 line-clamp-2 hover:text-sky-700">
+              <a href="article/i-chrysi-epochi-ton-bouzoukion-sti-dekaetia-tou-80.html">Νσταλγικό ταξίδι: Η χρυσή εποχή των μπουζουκιών στη δεκαετία του &#x27;80</a>
+            </h2>
+            <p class="text-sm text-slate-600 line-clamp-3 mb-4 flex-1">Μια νοσταλγική αναδρομή στις θρυλικές νύχτες της δεκαετίας του &#x27;80 στα νυχτερινά κέντρα, γεμάτες πολυτέλεια, λουλούδια και έντονα αισθήματα.</p>
+            <a href="article/i-chrysi-epochi-ton-bouzoukion-sti-dekaetia-tou-80.html" class="text-sm font-semibold text-sky-600 hover:text-sky-800 inline-flex items-center">Διαβάστε περισσότερα →</a>
+          </div>
+        </article>
+
+        <article class="news-card bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition" data-cat="Ελλάδα" data-search="ρομαντικό ταξίδι στο λονδίνο για τη δέσποινα βανδή και τον βασίλη μπισμπίκη στη βρετανική πρωτεύουσα ταξίδεψαν η δέσποινα βανδή και ο βασίλης μπισμπίκης, με αφορμή την προβολή της νέας ταινίας στην οποία πρωταγωνιστεί ο γνωστός ηθοποιός.">
+          <a href="article/romantiko-taxidi-sto-londino-gia-ti-despoina-vandi-kai-ton-vasili-mpismpiki.html" class="block overflow-hidden h-48">
+            <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=80" alt="Ρομαντικό ταξίδι στο Λονδίνο για τη Δέσποινα Βανδή και τον Βασίλη Μπισμπίκη" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+          </a>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+              <span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full">Ελλάδα</span>
+              <span>01/12/2026 • 11:15</span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-900 mb-2 line-clamp-2 hover:text-sky-700">
+              <a href="article/romantiko-taxidi-sto-londino-gia-ti-despoina-vandi-kai-ton-vasili-mpismpiki.html">Ρομαντικό ταξίδι στο Λονδίνο για τη Δέσποινα Βανδή και τον Βασίλη Μπισμπίκη</a>
+            </h2>
+            <p class="text-sm text-slate-600 line-clamp-3 mb-4 flex-1">Στη βρετανική πρωτεύουσα ταξίδεψαν η Δέσποινα Βανδή και ο Βασίλης Μπισμπίκης, με αφορμή την προβολή της νέας ταινίας στην οποία πρωταγωνιστεί ο γνωστός ηθοποιός.</p>
+            <a href="article/romantiko-taxidi-sto-londino-gia-ti-despoina-vandi-kai-ton-vasili-mpismpiki.html" class="text-sm font-semibold text-sky-600 hover:text-sky-800 inline-flex items-center">Διαβάστε περισσότερα →</a>
+          </div>
+        </article>
+
+        <article class="news-card bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition" data-cat="Πολιτισμός" data-search="χανιά: η κεντρική αίθουσα του καμ πήρε το όνομα των δημήτρη και σουζάνας αντωνακάκη σε ειδική τελετή που πραγματοποιήθηκε το σάββατο 28 νοεμβρίου, η κεντρική αίθουσα του κέντρου αρχιτεκτονικής μεσογείου στα χανιά μετονόμασε τον χώρο της τιμώντας τους σπουδαίους αρχιτέκτονες.">
+          <a href="article/chania-kenatriki-aithoysa-kam-dimitri-kai-souzanas-antonakaki.html" class="block overflow-hidden h-48">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="Χανιά: Η κεντρική αίθουσα του ΚΑΜ πήρε το όνομα των Δημήτρη και Σουζάνας Αντωνακάκη" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+          </a>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+              <span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full">Πολιτισμός</span>
+              <span>01/12/2026 • 11:14</span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-900 mb-2 line-clamp-2 hover:text-sky-700">
+              <a href="article/chania-kenatriki-aithoysa-kam-dimitri-kai-souzanas-antonakaki.html">Χανιά: Η κεντρική αίθουσα του ΚΑΜ πήρε το όνομα των Δημήτρη και Σουζάνας Αντωνακάκη</a>
+            </h2>
+            <p class="text-sm text-slate-600 line-clamp-3 mb-4 flex-1">Σε ειδική τελετή που πραγματοποιήθηκε το Σάββατο 28 Νοεμβρίου, η κεντρική αίθουσα του Κέντρου Αρχιτεκτονικής Μεσογείου στα Χανιά μετονόμασε τον χώρο της τιμώντας τους σπουδαίους αρχιτέκτονες.</p>
+            <a href="article/chania-kenatriki-aithoysa-kam-dimitri-kai-souzanas-antonakaki.html" class="text-sm font-semibold text-sky-600 hover:text-sky-800 inline-flex items-center">Διαβάστε περισσότερα →</a>
+          </div>
+        </article>
+
+        <article class="news-card bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition" data-cat="Χανιά" data-search="στα δικαστήρια ο πρόεδρος του σωματείου διανομέων χανίων για ενημέρωση σε ακραία καιρικά φαινόμενα σε δίκη οδηγείται ο πρόεδρος του σωματείου διανομέων χανίων, με την κατηγορία της διατάραξης κοινής ησυχίας, επειδή είχε προχωρήσει σε ενημέρωση για την απαγόρευση μετακινήσεων λόγω κακοκαιρίας.">
+          <a href="article/dikastiria-proedros-somateiou-dianomeon-chanion.html" class="block overflow-hidden h-48">
+            <img src="https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=80" alt="Στα δικαστήρια ο πρόεδρος του σωματείου διανομέων Χανίων για ενημέρωση σε ακραία καιρικά φαινόμενα" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+          </a>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+              <span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full">Χανιά</span>
+              <span>01/12/2026 • 11:14</span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-900 mb-2 line-clamp-2 hover:text-sky-700">
+              <a href="article/dikastiria-proedros-somateiou-dianomeon-chanion.html">Στα δικαστήρια ο πρόεδρος του σωματείου διανομέων Χανίων για ενημέρωση σε ακραία καιρικά φαινόμενα</a>
+            </h2>
+            <p class="text-sm text-slate-600 line-clamp-3 mb-4 flex-1">Σε δίκη οδηγείται ο πρόεδρος του σωματείου διανομέων Χανίων, με την κατηγορία της διατάραξης κοινής ησυχίας, επειδή είχε προχωρήσει σε ενημέρωση για την απαγόρευση μετακινήσεων λόγω κακοκαιρίας.</p>
+            <a href="article/dikastiria-proedros-somateiou-dianomeon-chanion.html" class="text-sm font-semibold text-sky-600 hover:text-sky-800 inline-flex items-center">Διαβάστε περισσότερα →</a>
+          </div>
+        </article>
+
+        <article class="news-card bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden flex flex-col hover:shadow-md transition" data-cat="Ελλάδα" data-search="κόκκινα δάνεια: η κρίσιμη αναζήτηση του πραγματικού δανεισδότη και οι επιπτώσεις μιας πρώτης τάξεως ανάλυση γύρω από το περίπλοκο ζήτημα των κόκκινων δανείων και την ταυτότητα των τελικών πιστωτών.">
+          <a href="article/kokkina-daneia-poios-einai-o-daneistis-mas.html" class="block overflow-hidden h-48">
+            <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=80" alt="Κόκκινα δάνεια: Η κρίσιμη αναζήτηση του πραγματικού δανεισδότη και οι επιπτώσεις" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+          </a>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between text-xs text-slate-500 mb-2">
+              <span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full">Ελλάδα</span>
+              <span>01/12/2026 • 11:14</span>
+            </div>
+            <h2 class="text-lg font-bold text-slate-900 mb-2 line-clamp-2 hover:text-sky-700">
+              <a href="article/kokkina-daneia-poios-einai-o-daneistis-mas.html">Κόκκινα δάνεια: Η κρίσιμη αναζήτηση του πραγματικού δανεισδότη και οι επιπτώσεις</a>
+            </h2>
+            <p class="text-sm text-slate-600 line-clamp-3 mb-4 flex-1">Μιας πρώτης τάξεως ανάλυση γύρω από το περίπλοκο ζήτημα των κόκκινων δανείων και την ταυτότητα των τελικών πιστωτών.</p>
+            <a href="article/kokkina-daneia-poios-einai-o-daneistis-mas.html" class="text-sm font-semibold text-sky-600 hover:text-sky-800 inline-flex items-center">Διαβάστε περισσότερα →</a>
+          </div>
+        </article>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 text-center py-6 text-sm mt-12">
+    <p>© 2026 Χανιά Νέα — Αυτόματη Ενημέρωση Τοπικής Επικαιρότητας</p>
+  </footer>
+
+  <script>
+    let currentCat = 'Όλα';
+    function filterCat(cat) {
+      currentCat = cat;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-sky-500 text-white';
+        } else {
+          btn.className = 'cat-btn px-3.5 py-1.5 rounded-full text-sm font-medium transition bg-blue-900/60 text-sky-100 hover:bg-blue-800';
+        }
+      });
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      document.querySelectorAll('.news-card').forEach(card => {
+        const matchCat = (currentCat === 'Όλα' || card.dataset.cat === currentCat);
+        const matchSearch = card.dataset.search.includes(q);
+        card.style.display = (matchCat && matchSearch) ? 'flex' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

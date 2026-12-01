@@ -1,0 +1,38 @@
+name: Auto Fetch & Build Chania News
+
+on:
+  schedule:
+    - cron: '0 * * * *' # Τρέχει αυτόματα κάθε 1 ώρα (στο :00)
+  workflow_dispatch:    # Επιτρέπει και χειροκίνητο πάτημα κουμπιού από το GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch & Rewrite News + Build HTML
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python bot.py
+          python build_site.py
+
+      - name: Commit & Push updated site
+        run: |
+          git config --local user.email "bot@chanianews.local"
+          git config --local user.name "Chania News Bot"
+          git add data/ public/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update news $(date +'%Y-%m-%d %H:%M')" && git push)
