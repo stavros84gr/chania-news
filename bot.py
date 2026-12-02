@@ -95,7 +95,8 @@ def rewrite_with_ai(client: genai.Client, raw_title: str, raw_summary: str) -> R
     raise last_error
 
 
-def extract_image(entry, soup):
+def extract_image(entry, soup=None):
+    import re
     if hasattr(entry, "media_content") and entry.media_content:
         url = entry.media_content[0].get("url", "")
         if url.startswith("http"):
@@ -104,6 +105,13 @@ def extract_image(entry, soup):
         url = entry.enclosures[0].get("href", "")
         if url.startswith("http"):
             return url
+    html_blob = ""
+    if hasattr(entry, "content") and entry.content:
+        html_blob += entry.content[0].get("value", "")
+    html_blob += getattr(entry, "summary", "") + getattr(entry, "description", "")
+    m = re.search(r"<img[^>]+src=[\"\'](https?://[^\"\']+)[\"\']", html_blob, re.I)
+    if m:
+        return m.group(1)
     if soup:
         og = soup.find("meta", property="og:image")
         if og and og.get("content", "").startswith("http"):
@@ -157,7 +165,7 @@ def run():
                     "category": ai_article.category,
                     "source_name": feed_info["name"],
                     "source_url": link,
-                "image_url": extract_image(entry, soup),
+                "image_url": extract_image(entry),
                     "published_at": datetime.now().isoformat(),
                 }
                 articles.insert(0, article_record)
