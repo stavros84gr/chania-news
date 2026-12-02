@@ -118,13 +118,20 @@ def extract_image(entry, soup=None):
             return og["content"]
     return ""
 
-def is_duplicate_topic(new_title, articles, threshold=0.62):
+def is_duplicate_topic(new_title, articles, threshold=0.52):
+    import re
     from difflib import SequenceMatcher
     nt = new_title.lower().strip()
-    for art in articles[:50]:
+    n_words = set(w for w in re.findall(r"[α-ωάέήίόύώϊϋΐΰa-z0-9]{5,}", nt))
+    for art in articles[:60]:
         ot = art.get("title", "").lower().strip()
         if SequenceMatcher(None, nt, ot).ratio() >= threshold:
             return True
+        o_words = set(w for w in re.findall(r"[α-ωάέήίόύώϊϋΐΰa-z0-9]{5,}", ot))
+        if n_words and o_words:
+            overlap = len(n_words & o_words) / min(len(n_words), len(o_words))
+            if overlap >= 0.55 and len(n_words & o_words) >= 2:
+                return True
     return False
 
 def run():
