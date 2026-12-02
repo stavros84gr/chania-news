@@ -2,7 +2,7 @@ name: Auto Fetch & Build Chania News
 
 on:
   schedule:
-    - cron: '23 * * * *' # Τρέχει αυτόματα κάθε 1 ώρα (στο :00)
+    - cron: '23 * * * *'
   workflow_dispatch:    # Επιτρέπει και χειροκίνητο πάτημα κουμπιού από το GitHub
 
 permissions:
