@@ -1,5 +1,17 @@
 [
   {
+    "id": 301,
+    "title": "Χανιά: Παράταση έως τις 31 Δεκεμβρίου για τις πληρωμές του Μεταφορικού Ισοδύναμου σε επιχειρήσεις",
+    "slug": "xania-mexri-tis-31-dekemvriou-oi-pliromes-tou-metaforikou-isodynamou",
+    "summary": "Σημαντική ενημέρωση από το Επιμελητήριο Χανίων για την καταβολή του Μεταφορικού Ισοδύναμου στις νησιωτικές επιχειρήσεις, με καταληκτική ημερομηνία την 31η Δεκεμβρίου.",
+    "content_html": "<p>Συνεχείς είναι οι παρεμβάσεις του Επιμελητηρίου Χανίων με στόχο τη στήριξη της τοπικής νησιωτικής επιχειρηματικότητας, θέτοντας ως απόλυτη προτεραιότητα την αντιμετώπιση του αυξημένου μεταφορικού κόστους που επιβαρύνει την ανταγωνιστικότητα των επιχειρήσεων.</p><p>Σύμφωνα με επίσημη ενημέρωση από τον Γενικό Γραμματέα Αιγαίου και Νησιωτικής Πολιτικής, κ. Φώτη Μάγγο, οι δικαιούχες νησιωτικές επιχειρήσεις θα λάβουν την προβλεπόμενη χρηματοδότηση μέσω του μέτρου του «Μεταφορικού Ισοδύναμου» για το έτος 2023 έως τις 31 Δεκεμβρίου.</p>",
+    "category": "Χανιά",
+    "source_name": "Παρακρητικά",
+    "source_url": "https://www.parakritika.gr/03/12/2026/para-kritika/chania-mechri-tis-31-dekemvrioy-oi-pliromes-toy-metaforikoy-isodynamoy-gia-tis-nisiotikes-epicheiriseis/",
+    "image_url": "",
+    "published_at": "2026-12-03T20:33:53.210200"
+  },
+  {
     "id": 302,
     "title": "Αμετακίνητα εμπόδια στην καθημερινότητα των ΑμεΑ: Οι προκλήσεις της συμπερίληψης",
     "slug": "dysprositi-kathimerinotita-gia-atoma-me-anapiria",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.naftemporiki.gr/finance/economy/2197751/epidotisi-sto-fysiko-aerio-posa-pairnoyme-tora-posa-prepei-na-epistrepsoyme-tin-anoixi/?utm_source=rss&utm_medium=rss&utm_campaign=epidotisi-sto-fysiko-aerio-posa-pairnoyme-tora-posa-prepei-na-epistrepsoyme-tin-anoixi",
     "image_url": "",
     "published_at": "2026-12-02T18:34:10.001433"
-  },
-  {
-    "id": 113,
-    "title": "Γαύδος: Ολοκληρώθηκε δύσκολη επιχείρηση διάσωσης 171 μεταναστών από την ΕΜΑΚ",
-    "slug": "gavdos-oloklirothike-i-epixeirisi-diasosis-metanaston",
-    "summary": "Σε απόκρημνα βράχια της Γαύδου εντοπίστηκαν και διασώθηκαν 171 μετανάστες, ανάμεσά τους γυναίκες και παιδιά, σε μια επιχείρηση υψηλού κινδύνου.",
-    "content_html": "<p>Αίσιο τέλος είχε η μεγάλη επιχείρηση διάσωσης δεκάδων μεταναστών και προσφύγων που είχαν εγκλωβιστεί σε δυσπρόσιτες και απόκρημνες ακτές της Γαύδου. Οι άνθρωποι αυτοί είχαν καταφέρει να ανέβουν σε απότομα βράχια σε μεγάλο υψόμετρο, αναζητώντας καταφύγιο.</p><p>Στην επιχείρηση συμμετείχαν κλιμάκια της ΕΜΑΚ, τα οποία αξιοποίησαν ειδικό εξοπλισμό και σκοινιά για να προσεγγίσουν το δύσβατο σημείο και να απεγκλωβίσουν συνολικά 171 άτομα, μεταξύ των οποίων βρίσκονταν γυναίκες και μικρά παιδιά. Η επιχείρηση ολοκληρώθηκε με επιτυχία, παρά τις αντίξοες συνθήκες που επικρατούσαν στην περιοχή.</p>",
-    "category": "Κρήτη",
-    "source_name": "ΕΡΤ News",
-    "source_url": "https://www.ertnews.gr/eidiseis/gaydos-oloklirothike-i-epixeirisi-diasosis-metanaston-kai-prosfygon-me-ti-syndromi-tis-emak-apokleistiko-vinteo-tou-ertnews/",
-    "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/12/stigmiotypo-othonis-2026-12-02-195305.png",
-    "published_at": "2026-12-02T18:33:40.319330"
   }
 ]
