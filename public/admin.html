@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin - Chania News</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f4f6f9; color: #1a202c; margin: 0; padding: 20px; }
+    .container { max-width: 900px; margin: 0 auto; }
+    .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); margin-bottom: 20px; }
+    h1 { margin: 0 0 15px; font-size: 22px; display: flex; justify-content: space-between; align-items: center; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; }
+    input[type="password"], input[type="text"] { flex: 1; min-width: 220px; padding: 10px 14px; border: 1px solid #cbd5e0; border-radius: 8px; font-size: 14px; }
+    button { padding: 10px 16px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 14px; transition: opacity .15s; }
+    button:hover { opacity: 0.9; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-green { background: #059669; color: #fff; }
+    .btn-danger { background: #dc2626; color: #fff; padding: 7px 12px; font-size: 13px; }
+    .article-item { display: flex; justify-content: space-between; align-items: center; gap: 15px; padding: 14px 0; border-bottom: 1px solid #edf2f7; }
+    .article-item:last-child { border-bottom: none; }
+    .meta { font-size: 12px; color: #718096; margin-top: 4px; }
+    .title a { color: #1a202c; text-decoration: none; font-weight: 600; font-size: 15px; }
+    .title a:hover { color: #2563eb; }
+    #status { font-size: 14px; font-weight: 500; margin-top: 10px; color: #059669; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1>
+      <span>🛠️ Διαχείριση Chania News</span>
+      <button class="btn-green" onclick="triggerBuild()">▶ Ενημέρωση Τώρα</button>
+    </h1>
+    <div class="row">
+      <input type="password" id="tokenInput" placeholder="Επικόλλησε το GitHub Token (github_pat_...)">
+      <button class="btn-primary" onclick="saveToken()">Σύνδεση & Φόρτωση</button>
+    </div>
+    <div id="status"></div>
+  </div>
+
+  <div class="card" id="articlesCard" style="display:none;">
+    <div class="row" style="margin-bottom: 15px;">
+      <input type="text" id="searchInput" placeholder="Αναζήτηση άρθρου..." oninput="renderArticles()">
+    </div>
+    <div id="articlesList"></div>
+  </div>
+</div>
+
+<script>
+const OWNER = "stavros84gr";
+const REPO = "chania-news";
+const BRANCH = "main";
+let articles = [];
+let fileSha = "";
+
+function utf8ToB64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  bytes.forEach(b => bin += String.fromCharCode(b));
+  return btoa(bin);
+}
+
+function b64ToUtf8(b64) {
+  const bin = atob(b64.replace(/\n/g, ""));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+
+function getToken() {
+  return localStorage.getItem("gh_admin_token") || "";
+}
+
+function setStatus(msg, isError = false) {
+  const el = document.getElementById("status");
+  el.style.color = isError ? "#dc2626" : "#059669";
+  el.textContent = msg;
+}
+
+async function saveToken() {
+  const val = document.getElementById("tokenInput").value.trim();
+  if (val) localStorage.setItem("gh_admin_token", val);
+  await loadArticles();
+}
+
+async function ghFetch(path, options = {}) {
+  const token = getToken();
+  const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}${path}`, {
+    ...options,
+    headers: {
+      "Authorization": `Bearer ${token}`,
+      "Accept": "application/vnd.github+json",
+      "Content-Type": "application/json",
+      ...(options.headers || {})
+    }
+  });
+  return res;
+}
+
+async function loadArticles() {
+  const token = getToken();
+  if (!token) return;
+  document.getElementById("tokenInput").value = token;
+  setStatus("Φόρτωση άρθρων από GitHub...");
+  try {
+    const res = await ghFetch(`/contents/data/articles.json?ref=${BRANCH}&t=${Date.now()}`);
+    if (!res.ok) throw new Error("Λάθος Token ή δικαιώματα (Code: " + res.status + ")");
+    const data = await res.json();
+    fileSha = data.sha;
+    articles = JSON.parse(b64ToUtf8(data.content));
+    document.getElementById("articlesCard").style.display = "block";
+    setStatus(`Φορτώθηκαν ${articles.length} άρθρα.`);
+    renderArticles();
+  } catch (e) {
+    setStatus(e.message, true);
+  }
+}
+
+function renderArticles() {
+  const q = document.getElementById("searchInput").value.toLowerCase();
+  const list = document.getElementById("articlesList");
+  const filtered = articles
+    .map((a, idx) => ({ ...a, _idx: idx }))
+    .filter(a => (a.title || "").toLowerCase().includes(q) || (a.category || "").toLowerCase().includes(q))
+    .slice(0, 80);
+
+  list.innerHTML = filtered.map(a => `
+    <div class="article-item">
+      <div>
+        <div class="title"><a href="/article/${a.slug || ''}.html" target="_blank">${a.title || 'Χωρίς τίτλο'}</a></div>
+        <div class="meta">${a.category || 'Γενικά'} • ${a.published || a.date || ''} • ${a.source || ''}</div>
+      </div>
+      <button class="btn-danger" onclick="deleteArticle(${a._idx}, '${(a.slug || '').replace(/'/g, '')}')">Διαγραφή</button>
+    </div>
+  `).join("");
+}
+
+async function deleteArticle(idx, slug) {
+  const art = articles[idx];
+  if (!confirm(`Να διαγραφεί οριστικά το άρθρο:\n"${art.title}" ;`)) return;
+  setStatus("Διαγραφή άρθρου...");
+
+  try {
+    // 1. Αφαίρεση από articles.json
+    const updated = articles.filter((_, i) => i !== idx);
+    const putRes = await ghFetch(`/contents/data/articles.json`, {
+      method: "PUT",
+      body: JSON.stringify({
+        message: `Admin delete: ${slug || art.title.slice(0, 40)}`,
+        content: utf8ToB64(JSON.stringify(updated, null, 2)),
+        sha: fileSha,
+        branch: BRANCH
+      })
+    });
+    if (!putRes.ok) throw new Error("Αποτυχία ενημέρωσης articles.json");
+    const putData = await putRes.json();
+    fileSha = putData.content.sha;
+    articles = updated;
+    renderArticles();
+
+    // 2. Διαγραφή του HTML αρχείου αν υπάρχει
+    if (slug) {
+      const htmlRes = await ghFetch(`/contents/public/article/${slug}.html?ref=${BRANCH}`);
+      if (htmlRes.ok) {
+        const htmlData = await htmlRes.json();
+        await ghFetch(`/contents/public/article/${slug}.html`, {
+          method: "DELETE",
+          body: JSON.stringify({
+            message: `Remove HTML: ${slug}.html`,
+            sha: htmlData.sha,
+            branch: BRANCH
+          })
+        });
+      }
+    }
+
+    // 3. Rebuild site χωρίς να ξανακατεβάσει (ή με κανονικό workflow)
+    await triggerBuild(true);
+    setStatus("Το άρθρο διαγράφηκε! Το site ενημερώνεται σε ~1-2 λεπτά.");
+  } catch (e) {
+    setStatus("Σφάλμα: " + e.message, true);
+  }
+}
+
+async function triggerBuild(silent = false) {
+  if (!silent) setStatus("Εκκίνηση ενημέρωσης...");
+  const res = await ghFetch(`/actions/workflows/auto_news.yml/dispatches`, {
+    method: "POST",
+    body: JSON.stringify({ ref: BRANCH })
+  });
+  if (!silent) {
+    setStatus(res.ok ? "Ξεκίνησε το run στο GitHub Actions!" : "Σφάλμα εκκίνησης (" + res.status + ")", !res.ok);
+  }
+}
+
+if (getToken()) loadArticles();
+</script>
+</body>
+</html>
