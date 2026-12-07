@@ -1,5 +1,17 @@
 [
   {
+    "id": 301,
+    "title": "Κακοκαιρία: Υποχρεωτικές οι αντιολισθητικές αλυσίδες σε Αθηνών-Θηβών και Οινόης-Πόρτο Γερμενού",
+    "slug": "kakokairia-ypoxreotikes-oi-antiolisthitikes-alysides-athinon-thivon",
+    "summary": "Σε ισχύ είναι ο υποχρεωτικός εφοδιασμός των οχημάτων με αντιολισθητικά μέσα σε τμήματα του οδικού δικτύου λόγω της κακοκαιρίας.",
+    "content_html": "<p>Σε εξέλιξη βρίσκονται τα έντονα καιρικά φαινόμενα σε πολλές περιοχές της χώρας, φέρνοντας περιορισμούς στην κυκλοφορία των οχημάτων. Σύμφωνα με επίσημη ανακοίνωση της Ελληνικής Αστυνομίας, υποχρεωτικός είναι πλέον ο εφοδιασμός των αυτοκινήτων με αντιολισθητικές αλυσίδες ή άλλα αντίστοιχα μέσα.</p><p>Ειδικότερα, τα μέτρα αφορούν την παλαιά Εθνική Oδό Αθηνών – Θηβών, καθώς και το οδικό δίκτυο στο τμήμα Οινόη – Πόρτο Γερμενό. Οι οδηγοί που κινούνται στις συγκεκριμένες περιοχές καλούνται να είναι ιδιαίτερα προσεκτικοί και να ακολουθούν τις οδηγίες των αρχών.</p>",
+    "category": "Ελλάδα",
+    "source_name": "ΕΡΤ News",
+    "source_url": "https://www.ertnews.gr/eidiseis/kakokairia-ypoxreotikes-oi-antiolisthitikes-alysides-stin-peo-athinon-thivon-kai-stin-oinois-porto-germenou/",
+    "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/12/alisides-768x403-1.jpg",
+    "published_at": "2026-12-07T00:02:25.972752"
+  },
+  {
     "id": 302,
     "title": "Εντυπωσιακό show με drones από το Πολεμικό Ναυτικό στον Πειραιά για τον Άγιο Νικόλαο",
     "slug": "entyposiako-drone-show-polemikou-naytikoy-peiraia",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.ertnews.gr/roi-idiseon/o-xristos-ksenakis-sto-ertnews-i-kyvernoepithesi-sta-kratika-systimata-einai-ena-sovaro-peristatiko-kai-ena-kampanaki-gia-tin-ellada/",
     "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/12/pexels-sora-shimazaki-5926382-scaled.jpg",
     "published_at": "2026-12-05T13:32:48.591664"
-  },
-  {
-    "id": 303,
-    "title": "Τραγωδία στα Τρίκαλα: Αιφνίδιος θάνατος βρέφους 38 ημερών - Φως στα αίτια θα ρίξει η νεκροψία",
-    "slug": "tragodia-sta-trikala-pethane-vrefos-molis-38-imeron",
-    "summary": "Σοκ στην τοπική κοινωνία των Τρικάλων προκάλεσε ο αιφνίδιος θάνατος ενός βρέφους μόλις 38 ημερών, με τις Αρχές να ερευνούν τις συνθήκες της τραγωδίας.",
-    "content_html": "<p>Βαθιά θλίψη και σοκ έχει προκαλέσει στην τοπική κοινωνία των Τρικάλων η είδηση του αιφνίδιου θανάτου ενός βρέφους μόλις 38 ημερών, το οποίο έφυγε από τη ζωή κάτω από αδιευκρίνιστες μέχρι στιγμής συνθήκες.</p><p>Το τραγικό συμβάν σημειώθηκε, βυθίζοντας σε ανείπωτο πόνο την οικογένεια του άτυχου παιδιού. Σύμφωνα με τις πληροφορίες, οι αρμόδιες Αρχές έχουν ξεκινήσει έρευνα για να εξακριβώσουν τι ακριβώς συνέβη τις κρίσιμες ώρες πριν από την κατάρρευση του βρέφους.</p><p>Απάντηση στα ακριβή αίτια του θανάτου του αναμένεται να δώσει η διενέργεια νεκροψίας-νεκροτομής, η οποία θα φωτίσει τις πτυχές αυτής της οδυνηρής υπόθεσης.</p>",
-    "category": "Ελλάδα",
-    "source_name": "Zarpa News",
-    "source_url": "https://www.zarpanews.gr/tragodia-sta-trikala-pethane-vrefos-molis-38-imeron-ti-exetazoyn-oi-arches/",
-    "image_url": "https://www.zarpanews.gr/wp-content/uploads/2023/08/vrefos-3-768x505.jpg",
-    "published_at": "2026-12-05T13:32:01.261526"
   }
 ]
