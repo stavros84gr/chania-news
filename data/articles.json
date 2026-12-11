@@ -1,5 +1,17 @@
 [
   {
+    "id": 301,
+    "title": "Ο καιρός στην Κρήτη το Σάββατο 12 Δεκεμβρίου: Συννεφιά και τοπικές βροχές",
+    "slug": "o-kairos-stin-kriti-to-savvato-12-dekemvrioy",
+    "summary": "Με συννεφιά και τοπικές βροχές θα κυλήσει ο καιρός στην Κρήτη το Σάββατο 12 Δεκεμβρίου, σύμφωνα με τις προγνώσεις της μετεωρολογικής υπηρεσίας.",
+    "content_html": "<p>Συννεφιασμένος θα είναι ο ουρανός σε ολόκληρη την Κρήτη το Σάββατο 12 Δεκεμβρίου 2026, ενώ κατά τόπους αναμένονται ασθενείς βροχοπτώσεις. Οι μετεωρολογικές συνθήκες θα διατηρηθούν σχετικά ήπιες για την εποχή σε ολόκληρο το νησί.</p><p>Οι άνεμοι θα πνέουν από νοτιοδυτικές διευθύνσεις, με την έντασή τους να κυμαίνεται στα 3 με 4 μποφόρ. Ο υδράργυρος θα σημειώσει τιμές που θεωρούνται φυσιολογικές, με τη θερμοκρασία να κυμαίνεται από τους 11 έως τους 19 βαθμούς Κελσίου ανάλογα με την περιοχή.</p>",
+    "category": "Κρήτη",
+    "source_name": "Zarpa News",
+    "source_url": "https://www.zarpanews.gr/o-kairos-stin-kriti-to-savvato-12-dekemvrioy/",
+    "image_url": "https://www.zarpanews.gr/wp-content/uploads/2026/12/limani_vroxi.jpg",
+    "published_at": "2026-12-11T22:02:03.528439"
+  },
+  {
     "id": 302,
     "title": "Κακοκαιρία σε δύο κύματα στα Χανιά: Έντονα φαινόμενα, πτώση θερμοκρασίας και χιόνια στα ορεινά",
     "slug": "kakokairia-se-dyo-kymata-sta-xania-chionia-kai-isxyres-vroches",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.naftemporiki.gr/society/2201210/stin-tsimpida-ton-adiafthoron-tis-elas-dyo-eforiakoi-piran-fakelaki-me-antallagma-ti-meiosi-prostimoy/?utm_source=rss&utm_medium=rss&utm_campaign=stin-tsimpida-ton-adiafthoron-tis-elas-dyo-eforiakoi-piran-fakelaki-me-antallagma-ti-meiosi-prostimoy",
     "image_url": "",
     "published_at": "2026-12-10T14:06:24.072585"
-  },
-  {
-    "id": 311,
-    "title": "Λακωνία: Χωρίς τις αισθήσεις της εντοπίστηκε 57χρονη μετά από πυρκαγιά σε οικία",
-    "slug": "lakonia-nekri-57chroni-se-spiti-meta-apo-fotia",
-    "summary": "Τραγική κατάληξη είχε πυρκαγιά που ξέσπασε σε κατοικία στην περιοχή του Αγίου Γεωργίου Λακωνίας, με τους πυροσβέστες να εντοπίζουν νεκρή μια γυναίκα 57 ετών.",
-    "content_html": "<p>Τραγωδία σημειώθηκε νωρίς το απόγευμα της Πέμπτης στην περιοχή του Αγίου Γεωργίου στη Λακωνία, όπου μια 57χρονη γυναίκα έχασε τη ζωή της έπειτα από πυρκαγιά που εκδηλώθηκε στην οικία της. Στο σημείο έσπευσαν δυνάμεις της Πυροσβεστικής Υπηρεσίας για την κατάσβεση της φωτιάς, κατά τη διάρκεια της οποίας εντοπίστηκε η σορός της άτυχης γυναίκας.</p><p>Το αρμόδιο ανακριτικό τμήμα της Πυροσβεστικής διενεργεί προανάκριση για να εξακριβωθούν τα ακριβή αίτια που προκάλεσαν την πυρκαγιά και τις συνθήκες κάτω από τις οποίες συνέβη το μοιραίο περιστατικό.</p>",
-    "category": "Ελλάδα",
-    "source_name": "Ναυτεμπορική",
-    "source_url": "https://www.naftemporiki.gr/society/2201261/lakonia-nekri-57chroni-se-spiti-epeita-apo-fotia/?utm_source=rss&utm_medium=rss&utm_campaign=lakonia-nekri-57chroni-se-spiti-epeita-apo-fotia",
-    "image_url": "",
-    "published_at": "2026-12-10T14:06:07.866308"
   }
 ]
