@@ -1,6 +1,18 @@
 [
   {
     "id": 301,
+    "title": "Εκδήλωση μνήμης για τον Ελευθέριο Βενιζέλο στο θωρηκτό «Γεώργιος Αβέρωφ»",
+    "slug": "ekdilosi-mnimis-gia-ton-eleftherio-venizelo-sto-thorikto-averof",
+    "summary": "Συμβολική εκδήλωση για τη συμπλήρωση 90 ετών από τον θάνατο του Ελευθερίου Βενιζέλου φιλοξενήθηκε στο θωρηκτό «Γεώργιος Αβέρωφ», με τη συμμετοχή φορέων από την Κρήτη.",
+    "content_html": "<p>Μια εκδήλωση υψηλού συμβολισμού πραγματοποιήθηκε στο ιστορικό θωρηκτό «Γεώργιος Αβέρωφ», αποτίοντας φόρο τιμής στον μεγάλο Έλληνα πολιτικό και ηγέτη, Ελευθέριο Βενιζέλο, με αφορμή τη συμπλήρωση 90 ετών από τον θάνατό του.</p><p>Την εκδήλωση συνδιοργάνωσαν το Εθνικό Ίδρυμα Ερευνών και Μελετών «Ελευθέριος Κ. Βενιζέλος», το Παγκόσμιο Συμβούλιο Κρητών και το Πλωτό Μουσείο Θωρηκτό «Γεώργιος Αβέρωφ», αναδεικνύοντας τη διαχρονική παρακαταθήκη του Χανιώτη πολιτικού στην ιστορία της Ελλάδας.</p>",
+    "category": "Χανιά",
+    "source_name": "Αγώνας της Κρήτης",
+    "source_url": "https://agonaskritis.gr/ekdilosi-ypsilou-symvolismou-sto-thorikto-georgios-averof-gia-ta-90-chronia-apo-ton-thanato-tou-elevtheriou-venizelou/",
+    "image_url": "https://agonaskritis.gr/wp-content/uploads/2026/12/image-286.jpg",
+    "published_at": "2026-12-11T23:02:56.788929"
+  },
+  {
+    "id": 301,
     "title": "Ο καιρός στην Κρήτη το Σάββατο 12 Δεκεμβρίου: Συννεφιά και τοπικές βροχές",
     "slug": "o-kairos-stin-kriti-to-savvato-12-dekemvrioy",
     "summary": "Με συννεφιά και τοπικές βροχές θα κυλήσει ο καιρός στην Κρήτη το Σάββατο 12 Δεκεμβρίου, σύμφωνα με τις προγνώσεις της μετεωρολογικής υπηρεσίας.",
@@ -3586,17 +3598,5 @@
     "source_url": "https://flashnews.gr/post/1082720/kriti-el-as-ton-noemvrio-eginan-562-syllipseis-chiliades-oi-paravaseis-kai-oi-elegchoi/",
     "image_url": "https://flashnews.gr/wp-content/uploads/2026/12/ΚΡΗΤΗΣ-ELEGXOI.webp",
     "published_at": "2026-12-10T14:31:02.523100"
-  },
-  {
-    "id": 312,
-    "title": "Συνελήφθησαν δύο εφοριακοί από τους «αδιάφθορους» της ΕΛ.ΑΣ. για χρηματισμό",
-    "slug": "synelifthisan-dyo-eforiakoi-apo-tous-adiafthorous-tis-elas-gia-chrimatismo",
-    "summary": "Σε σύλληψη ενός προϊσταμένου και ενός ελεγκτή εφορίας προχώρησε η Υπηρεσία Εσωτερικών Υποθέσεων, καθώς κατηγορούνται ότι απαίτησαν και πήραν χρηματικό ποσό για να μειώσουν πρόστιμο.",
-    "content_html": "<p>Στη σύλληψη δύο υπαλλήλων της ΑΑΔΕ, ενός προϊσταμένου και ενός ελεγκτή, προχώρησαν οι «αδιάφθοροι» της Υπηρεσίας Εσωτερικών Υποθέσεων της Ελληνικής Αστυνομίας, έπειτα από καταγγελία για εκβιασμό και χρηματισμό.</p><p>Σύμφωνα με τις αρμόδιες αρχές, οι δύο εφοριακοί φέρονται να απαίτησαν και να έλαβαν παράνομη αμοιβή («φακελάκι») από επαγγελματία, με το αντάλλαγμα της μείωσης προστίμου που είχε επιβληθεί έπειτα από φορολογικό έλεγχο. Οι έρευνες συνεχίζονται, ενώ οι συλληφθέντες αναμένεται να οδηγηθούν ενώπιον της δικαιοσύνης.</p>",
-    "category": "Ελλάδα",
-    "source_name": "Ναυτεμπορική",
-    "source_url": "https://www.naftemporiki.gr/society/2201210/stin-tsimpida-ton-adiafthoron-tis-elas-dyo-eforiakoi-piran-fakelaki-me-antallagma-ti-meiosi-prostimoy/?utm_source=rss&utm_medium=rss&utm_campaign=stin-tsimpida-ton-adiafthoron-tis-elas-dyo-eforiakoi-piran-fakelaki-me-antallagma-ti-meiosi-prostimoy",
-    "image_url": "",
-    "published_at": "2026-12-10T14:06:24.072585"
   }
 ]
