@@ -1,6 +1,18 @@
 [
   {
     "id": 301,
+    "title": "Παγκόσμια πρωταθλήτρια στο σκάκι η 7χρονη Σοφία Καλίσκαμη",
+    "slug": "pagkosmia-protathlitria-sto-skaki-i-7chroni-sofia-kaliskami",
+    "summary": "Στην κορυφή του κόσμου βρέθηκε η μόλις 7 ετών Σοφία Καλίσκαμη, κατακτώντας το χρυσό μετάλλιο στο Παγκόσμιο Πρωτάθλημα Blitz της FIDE στο Κάιρο.",
+    "content_html": "<p>Μία ανεπανάληπτη παγκόσμια επιτυχία σημείωσε η μόλις επτά ετών Σοφία Καλίσκαμη, η οποία κατέκτησε την πρώτη θέση και το χρυσό μετάλλιο στο Παγκόσμιο Πρωτάθλημα Σκακιού Blitz της FIDE στην κατηγορία κοριτσιών U7.</p><p>Η νεαρή αθλήτρια ταξίδεψε στο Κάιρο της Αιγύπτου, όπου πραγματοποιήθηκε η διοργάνωση, και με μια εξαιρετική αγωνιστική παρουσία κατάφερε να ξεχωρίσει ανάμεσα σε σπουδαία ταλέντα από όλο τον κόσμο, φέρνοντας μια τεράστια διάκριση που κάνει περήφανη ολόκληρη τη χώρα.</p>",
+    "category": "Αθλητικά",
+    "source_name": "Zarpa News",
+    "source_url": "https://www.zarpanews.gr/i-sofia-kaliskami-katektise-tin-koryfi-i-7chroni-apo-ton-poro-kerdise-to-pagkosmio-protathlima-skaki-video/",
+    "image_url": "https://www.zarpanews.gr/wp-content/uploads/2026/12/Sophia-Kaliskami-768x488.webp",
+    "published_at": "2026-12-16T07:32:58.887026"
+  },
+  {
+    "id": 301,
     "title": "Θεσσαλονίκη: Καταδίκη αστυνομικού για το θανατηφόρο τροχαίο με θύμα 16χρονο ποδηλάτη",
     "slug": "thessaloniki-katadiki-astynomikou-gia-troxaio-16xronou",
     "summary": "Στη φυλακή οδηγείται αστυνομικός μετά την καταδικαστική απόφαση του δικαστηρίου για το τροχαίο δυστύχημα στους Αμπελόκηπους Θεσσαλονίκης.",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.naftemporiki.gr/politics/2202715/p-marinakis-ischyoyn-osa-echei-pei-o-prothypoyrgos-gia-tis-ekloges-politiki-aneythynotita-tis-antipoliteysis/?utm_source=rss&utm_medium=rss&utm_campaign=p-marinakis-ischyoyn-osa-echei-pei-o-prothypoyrgos-gia-tis-ekloges-politiki-aneythynotita-tis-antipoliteysis",
     "image_url": "",
     "published_at": "2026-12-14T11:35:28.995014"
-  },
-  {
-    "id": 314,
-    "title": "Αντώνης Σαμαράς: Οι αξίες μας πρέπει να εμπνέουν τους νέους και να μιλούν στην ψυχή του κόσμου",
-    "slug": "antonis-samaras-oi-axies-mas-prepei-na-empneoun",
-    "summary": "Δήλωση του πρώην Πρωθυπουργού Αντώνη Σαμαρά για τη σημασία των παραδοσιακών αξιών και την έμπνευση της νέας γενιάς.",
-    "content_html": "<p>Σε μια νέα παρέμβαση προχώρησε ο πρώην Πρωθυπουργός Αντώνης Σαμαράς, τονίζοντας την αναγκαιότητα να αναδειχθούν οι διαχρονικές αξίες και ο τρόπος με τον οποίο αυτές μπορούν να αγγίξουν την κοινωνία.</p><p>Όπως επεσήμανε χαρακτηριστικά, είναι κρίσιμο να αποδειχθεί στην πράξη ότι οι πολιτικές και κοινωνικές αξίες του χώρου του μιλούν στη ψυχή του κόσμου, εμπνέουν τη νεολαία και δείχνουν έναν ξεκάθαρο δρόμο για το μέλλον.</p>",
-    "category": "Ελλάδα",
-    "source_name": "Ναυτεμπορική",
-    "source_url": "https://www.naftemporiki.gr/politics/2202724/antonis-samaras-n-apodeixoyme-oti-oi-axies-mas-milane-stin-psychi-toy-kosmoy/?utm_source=rss&utm_medium=rss&utm_campaign=antonis-samaras-n-apodeixoyme-oti-oi-axies-mas-milane-stin-psychi-toy-kosmoy",
-    "image_url": "",
-    "published_at": "2026-12-14T11:34:59.218605"
   }
 ]
