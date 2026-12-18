@@ -1,6 +1,18 @@
 [
   {
     "id": 301,
+    "title": "Εφορία: Σχεδόν 10 δισ. ευρώ νέα χρέη και κρίσιμο στοίχημα η ρύθμιση των 120 δόσεων",
+    "slug": "eforia-nea-xrei-kai-rythmisi-120-doseon",
+    "summary": "Στα 111,13 δισ. ευρώ ανήλθαν οι συνολικές ληξιπρόθεσμες οφειλές προς την Εφορία τον Οκτώβριο, με τη νέα ρύθμιση των 120 δόσεων να αποτελεί κρίσιμο στοίχημα για την αποπληρωμή τους.",
+    "content_html": "<p>Σε υψηλά επίπεδα παραμένουν οι ληξιπρόθεσμες οφειλές προς τη Φορολογική Διοίκηση, καθώς το συνολικό ύψος των «κόκκινων» χρεών των πολιτών έφτασε τα 111,13 δισ. ευρώ στο τέλος Οκτωβρίου. Από το τεράστιο αυτό ποσό, μόλις ένα μικρό ποσοστό της τάξης του 7% βρίσκεται ενταγμένο σε κάποιο πρόγραμμα τμηματικής αποπληρωμής.</p><p>Το επόμενο διάστημα, καθοριστικό ρόλο στην πορεία των οφειλών θα παίξει η στάση που θα τηρήσουν οι εκατομμύρια φορολογούμενοι απέναντι στη νέα ρύθμιση των 120 δόσεων. Η επιτυχία του μέτρου αναμένεται να κρίνει την αποτελεσματικότητα της είσπραξης των νέων χρεών που συσσωρεύονται, αποτελώντας μια κρίσιμη δοκιμασία για τα δημόσια οικονομικά.</p>",
+    "category": "Ελλάδα",
+    "source_name": "ΕΡΤ News",
+    "source_url": "https://www.ertnews.gr/eidiseis/oikonomia/eforia-nea-xrei-sxedon-10-dis-eyro-mesa-sto-2026-stoixima-i-nea-rythmisi-ton-120-doseon/",
+    "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/12/xrei-768x432-1.jpg",
+    "published_at": "2026-12-18T04:04:09.012168"
+  },
+  {
+    "id": 301,
     "title": "Κρήτη: Στο \"μικροσκόπιο\" κύκλωμα εικονικών συνταγογραφήσεων με επίκεντρο φαρμακευτική εταιρεία",
     "slug": "kriti-kykloma-eikonikon-syntagografiseon-farmakeutiki-etairia",
     "summary": "Εξαρθρώθηκε πολυπλόκαμο δίκτυο εικονικών συνταγογραφήσεων σε βάρος του ΕΟΠΥΥ με δράση από το 2018 σε Χανιά και Ηράκλειο, με δεκάδες κατηγορούμενους.",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.naftemporiki.gr/finance/economy/2203913/doro-christoygennon-pote-katavalletai-stoys-ergazomenoys-toy-idiotikoy-tomea-pos-ypologizetai/?utm_source=rss&utm_medium=rss&utm_campaign=doro-christoygennon-pote-katavalletai-stoys-ergazomenoys-toy-idiotikoy-tomea-pos-ypologizetai",
     "image_url": "",
     "published_at": "2026-12-16T09:37:55.254778"
-  },
-  {
-    "id": 312,
-    "title": "Νέα κοινή επιχείρηση επιστροφής μεταναστών μέσω Frontex",
-    "slug": "nea-koini-epicheirisi-epistrofis-metanaston-meso-frontex",
-    "summary": "Σε εξέλιξη βρίσκεται η τρίτη κοινή επιχείρηση επιστροφής πολιτών τρίτων χωρών εντός είκοσι ημερών, στο πλαίσιο του σχεδιασμού του υπουργείου Μετανάστευσης και Ασύλου.",
-    "content_html": "<p>Με σταθερά αυξητικούς ρυθμούς συνεχίζεται η υλοποίηση του επιχειρησιακού σχεδιασμού του υπουργείου Μετανάστευσης και Ασύλου, με στόχο την επιτάχυνση των επιστροφών όσων δεν πληρούν τις προϋποθέσεις παραμονής στη χώρα.</p><p>Πρόκειται για την τρίτη κατά σειρά κοινή επιχείρηση επιστροφής πολιτών τρίτων χωρών που πραγματοποιείται μέσα σε διάστημα είκοσι ημερών, με τη συνδρομή της Frontex, καταγράφοντας αυξημένη δραστηριότητα στις διαδικασίες αναγκαστικών και οικειοθελών αναχωρήσεων.</p>",
-    "category": "Ελλάδα",
-    "source_name": "Ναυτεμπορική",
-    "source_url": "https://www.naftemporiki.gr/society/2203920/metanasteytiko-triti-se-20-meres-koini-epicheirisi-epistrofis-politon-triton-choron-meso-frontex/?utm_source=rss&utm_medium=rss&utm_campaign=metanasteytiko-triti-se-20-meres-koini-epicheirisi-epistrofis-politon-triton-choron-meso-frontex",
-    "image_url": "",
-    "published_at": "2026-12-16T09:37:26.649632"
   }
 ]
