@@ -1,5 +1,17 @@
 [
   {
+    "id": 301,
+    "title": "Θεσσαλονίκη: Νεκρή ηλικιωμένη σε πυρκαγιά που ξέσπασε σε διαμέρισμα",
+    "slug": "thessaloniki-nekri-ilikiomeni-apo-fotia-se-diamerisma",
+    "summary": "Τραγικό θάνατο βρήκε ηλικιωμένη γυναίκα κατά τη διάρκεια φωτιάς σε ισόγειο διαμέρισμα στη Θεσσαλονίκη.",
+    "content_html": "<p>Τραγική κατάληξη είχε πυρκαγιά που εκδηλώθηκε σε διαμέρισμα στην περιοχή της Άνω Πόλης στη Θεσσαλονίκη, με θύμα μια ηλικιωμένη γυναίκα η οποία εντοπίστηκε απανθρακωμένη.</p><p>Σύμφωνα με την Πυροσβεστική Υπηρεσία, η φωτιά ξέσπασε κάτω από αδιευκρίνιστες μέχρι στιγμής συνθήκες σε ισόγειο χώρο επί της οδού Φλωρίνης. Στο σημείο επιχείρησαν άμεσα δυνάμεις πυρόσβεσης, ωστόσο η επέμβαση δεν μπόρεσε να αποτρέψει τα χειρότερα για την ένοικο του διαμερίσματος.</p>",
+    "category": "Ελλάδα",
+    "source_name": "ΕΡΤ News",
+    "source_url": "https://www.ertnews.gr/eidiseis/thessaloniki-nekri-ilikiomeni-meta-apo-fotia-se-diamerisma-stin-ano-poli/",
+    "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/12/pyrosvestiki.jpg",
+    "published_at": "2026-12-19T23:02:50.243513"
+  },
+  {
     "id": 304,
     "title": "Αποκαταστάθηκε η κυκλοφορία στη Γραμμή 2 του Μετρό",
     "slug": "apokatastathike-i-kykloforia-sti-grammi-2-tou-metro",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.naftemporiki.gr/finance/economy/2205026/konta-sta-persina-epipeda-to-kostos-gia-to-christoygenniatiko-trapezi-sta-2249-eyro-ana-atomo-poy-katagrafontai-oi-megalyteres-ayxiseis/?utm_source=rss&utm_medium=rss&utm_campaign=konta-sta-persina-epipeda-to-kostos-gia-to-christoygenniatiko-trapezi-sta-2249-eyro-ana-atomo-poy-katagrafontai-oi-megalyteres-ayxiseis",
     "image_url": "",
     "published_at": "2026-12-18T11:05:51.700370"
-  },
-  {
-    "id": 306,
-    "title": "Τραγωδία στην Κεφαλονιά: Ψυχοκοινωνική στήριξη στις σχολικές κοινότητες μετά τον χαμό μαθητών",
-    "slug": "tragodia-stin-kefalonia-psychokoinoniki-stirixi-stis-scholikes-koinotites",
-    "summary": "Σε εξέλιξη βρίσκεται πρόγραμμα ψυχοκοινωνικής υποστήριξης για τους μαθητές και τους εκπαιδευτικούς στην Κεφαλονιά, μετά το τραγικό τροχαίο δυστύχημα που στοίχισε τη ζωή σε δύο παιδιά.",
-    "content_html": "<p>Βαθιά θλίψη και συγκίνηση έχει προκαλέσει το τραγικό τροχαίο δυστύχημα στην περιοχή της Σάμης στην Κεφαλονιά, το οποίο είχε ως αποτέλεσμα τον θάνατο δύο μαθητών, ενός 11χρονου αγοριού και μιας 17χρονης κοπέλας. Η τοπική κοινωνία και η εκπαιδευτική κοινότητα προσπαθούν να συνέλθουν από το σοκ της απώλειας.</p><p>Με εντολή του Υπουργείου Παιδείας, κινητοποιήθηκαν ειδικές ομάδες ψυχοκοινωνικής υποστήριξης προκειμένου να συνδράμουν τους μαθητές, τους εκπαιδευτικούς αλλά και τις οικογένειες που πλήττονται από αυτή τη μεγάλη τραγωδία, προσφέροντας βοήθεια στη διαχείριση του πένθους.</p>",
-    "category": "Ελλάδα",
-    "source_name": "Ναυτεμπορική",
-    "source_url": "https://www.naftemporiki.gr/society/2205058/dystychima-me-mathites-stin-kefalonia-psychokoinoniki-ypostirixi-stin-topiki-scholiki-koinotita/?utm_source=rss&utm_medium=rss&utm_campaign=dystychima-me-mathites-stin-kefalonia-psychokoinoniki-ypostirixi-stin-topiki-scholiki-koinotita",
-    "image_url": "",
-    "published_at": "2026-12-18T11:05:07.339278"
   }
 ]
