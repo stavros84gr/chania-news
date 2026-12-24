@@ -1,5 +1,17 @@
 [
   {
+    "id": 301,
+    "title": "Κακοκαιρία στην Κρήτη τα Χριστούγεννα με βροχές και θυελλώδεις ανέμους",
+    "slug": "o-kairos-stin-kriti-ta-xristougenna-me-vroxes",
+    "summary": "Βροχερός και με έντονους ανέμους θα είναι ο καιρός στην Κρήτη την Παρασκευή 25 Δεκεμβρίου, σύμφωνα με τις προγνώσεις της μετεωρολογικής υπηρεσίας.",
+    "content_html": "<p>Συννεφιασμένος και βροχερός θα είναι ο καιρός ανήμερα των Χριστουγέννων, Παρασκευή 25 Δεκεμβρίου 2026, σε ολόκληρη την Κρήτη. Σύμφωνα με τα προγνωστικά στοιχεία, τα φαινόμενα θα κάνουν αισθητή την παρουσία τους σε αρκετές περιοχές του νησιού.</p><p>Οι άνεμοι θα πνέουν από δυτικές διευθύνσεις με την έντασή τους να φτάνει τα 3 έως 5 μποφόρ, ενώ κατά τόπους ενδέχεται να είναι πιο ισχυροί. Η θερμοκρασία θα διατηρηθεί σε χειμερινά επίπεδα, κυμαινόμενη από 9 έως 15 βαθμούς Κελσίου, απαιτώντας προσοχή από όσους μετακινηθούν κατά τη διάρκεια των εορτών.</p>",
+    "category": "Κρήτη",
+    "source_name": "Zarpa News",
+    "source_url": "https://www.zarpanews.gr/o-kairos-stin-kriti-tin-paraskeyi-25-dekemvrioy/",
+    "image_url": "https://www.zarpanews.gr/wp-content/uploads/2021/12/vroxi-768x432.jpg",
+    "published_at": "2026-12-24T22:01:54.348745"
+  },
+  {
     "id": 302,
     "title": "Ασπρόπυργος: Υπό έλεγχο η μεγάλη φωτιά σε αποθήκες logistics - Σωτήρια η αποχώρηση των εργαζομένων",
     "slug": "aspropyrgos-ypo-elegcho-i-fotia-stis-apothikes-logistics",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.naftemporiki.gr/green/living/2207261/dimioyrgeitai-panelladiko-diktyo-syllogis-kai-anakyklosis-palaion-stromaton-ypnoy-pos-tha-leitoyrgei/?utm_source=rss&utm_medium=rss&utm_campaign=dimioyrgeitai-panelladiko-diktyo-syllogis-kai-anakyklosis-palaion-stromaton-ypnoy-pos-tha-leitoyrgei",
     "image_url": "",
     "published_at": "2026-12-23T10:36:41.473476"
-  },
-  {
-    "id": 307,
-    "title": "Συμφωνία ΠΝΟ και ΣΕΕΝ για νέες αυξήσεις στους ναυτικούς",
-    "slug": "pno-kai-seen-symfonia-gia-misthologikes-ayxiseis",
-    "summary": "Συμφωνία για νέα Συλλογική Σύμβαση Εργασίας στα επιβατηγά πλοία επετεύχθη μεταξύ ΠΝΟ και ΣΕΕΝ, προβλέποντας εγγυημένες μισθολογικές αυξήσεις για τα επόμενα χρόνια.",
-    "content_html": "<p>Σημαντική συμφωνία υπεγράφη μεταξύ της Πανελλήνιας Ναυτικής Ομοσπονδίας (ΠΝΟ) και του Συνδέσμου Επιχειρήσεων Επιβατηγού Ναυτιλίας (ΣΕΕΝ) σχετικά με τη νέα Συλλογική Σύμβαση Εργασίας για τα επιβατηγά πλοία διεθνών πλόων και τα μεσογειακά τουριστικά πλοία.</p><p>Η νέα σύμβαση εξασφαλίζει εγγυημένες μισθολογικές αυξήσεις για τους ναυτικούς, κατοχυρώνοντας ποσοστό 4% για το έτος 2027 και 3% για το 2028, ενισχύοντας το εισόδημα των εργαζομένων στον κλάδο της ακτοπλοΐας και της ναυτιλίας γενικότερα.</p>",
-    "category": "Ελλάδα",
-    "source_name": "Ναυτεμπορική",
-    "source_url": "https://www.naftemporiki.gr/maritime/2207279/pno-misthologikes-ayxiseis-me-eggyimeno-4-to-2027-kai-3-to-2028/?utm_source=rss&utm_medium=rss&utm_campaign=pno-misthologikes-ayxiseis-me-eggyimeno-4-to-2027-kai-3-to-2028",
-    "image_url": "",
-    "published_at": "2026-12-23T10:36:25.717070"
   }
 ]
