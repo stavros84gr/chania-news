@@ -1,5 +1,17 @@
 [
   {
+    "id": 301,
+    "title": "Αλέξης Καλοκαιρινός: Επιτάχυνση του πολεοδομικού σχεδιασμού στο Ηράκλειο",
+    "slug": "alexis-kalokairinos-epitachynsi-poleodomikoy-schediasmoy-irakleio",
+    "summary": "Σημαντικά βήματα στην πολεοδομική ανασυγκρότηση του Ηρακλείου, με έμφαση στην περιοχή Κάτω Κατσαμπά, επεσήμανε ο δήμαρχος Αλέξης Καλοκαιρινός.",
+    "content_html": "<p>Σημαντική πρόοδος στον πολεοδομικό σχεδιασμό του Δήμου Ηρακλείου καταγράφεται την τελευταία τριετία, σύμφωνα με τον δήμαρχο Αλέξη Καλοκαιρινό, ο οποίος τόνισε ότι το έργο της πολεοδομικής αναζωογόνησης έχει επιταχυνθεί σημαντικά. Το Δημοτικό Συμβούλιο ενέκρινε ομόφωνα την πρόταση της Δημοτικής Αρχής αναφορικά με τις ενστάσεις της Πολεοδομικής Μελέτης για την περιοχή του Κάτω Κατσαμπά.</p><p>Κατά τη διάρκεια της διαδικασίας, εξετάστηκαν δεκάδες ομάδες ενστάσεων ιδιωτών, ενώ επισημάνθηκε η μακρόχρονη πορεία ωρίμανσης της παρέμβασης που αφορά μια έκταση περίπου 870 στρεμμάτων. Η δημοτική αρχή συνεχίζει τις προσπάθειες για την ολοκλήρωση κρίσιμων πολεοδομικών σχεδίων που εκκρεμούσαν για χρόνια στο νησί.</p>",
+    "category": "Κρήτη",
+    "source_name": "Kriti24",
+    "source_url": "https://www.kriti24.gr/alexis-kalokairinos-tin-teleftaia-trietia-to-poleodomiko-ergo-tou-dimou-anazoogonithike-kai-epitachynthike-simantika/",
+    "image_url": "https://www.kriti24.gr/wp-content/uploads/2026/12/ΔΣ_1.jpeg",
+    "published_at": "2026-12-29T01:35:56.085664"
+  },
+  {
     "id": 304,
     "title": "Απόπειρα κυβερνοεπίθεσης στο e-banking της Τράπεζας Χανίων",
     "slug": "apopeira-kyvernoepithesis-sto-e-banking-tis-trapezas-chanion",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.ertnews.gr/eidiseis/ellada/ayksanetai-i-piesi-sto-esy-apo-ti-gripi-kai-ton-koronoio-ypertriplasiastikan-oi-nosileies-pentaplasiastikan-oi-eisagoges-se-meth/",
     "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/12/5163074-scaled.jpg",
     "published_at": "2026-12-26T18:03:47.458335"
-  },
-  {
-    "id": 302,
-    "title": "Σε κατάσταση Red Code η Κρήτη λόγω επικίνδυνων καιρικών φαινομένων",
-    "slug": "kriti-se-katastasi-red-code-logo-tis-kakokairias",
-    "summary": "Σε αυξημένη ετοιμότητα και κατάσταση Red Code βρίσκεται η Περιφέρεια Κρήτης λόγω ισχυρής κακοκαιρίας με κίνδυνο πλημμυρών και θυελλώδεις ανέμους.",
-    "content_html": "<p>Σε κατάσταση συναγερμού Red Code τέθηκε η Περιφέρεια Κρήτης ενόψει της νέας ισχυρής κακοκαιρίας που πλήττει το νησί, σύμφωνα με το Έκτακτο Δελτίο Επιδείνωσης Καιρού της ΕΜΥ. Οι αρμόδιες αρχές και η Πολιτική Προστασία βρίσκονται σε πλήρη κινητοποίηση για την αντιμετώπιση τυχόν πλημμυρικών φαινομένων και ακραίων καταστάσεων.</p><p>Ιδιαίτερη προσοχή συνιστάται στους πολίτες, καθώς προβλέπονται θυελλώδεις άνεμοι και έντονες βροχοπτώσεις σε ολόκληρο το νησί. Οι υπηρεσίες παραμένουν σε επιφυλακή, ενώ καλούνται οι κάτοικοι να περιορίσουν τις μετακινήσεις τους στις απολύτως απαραίτητες όσο διαρκεί το κύμα κακοκαιρίας.</p>",
-    "category": "Κρήτη",
-    "source_name": "ΕΡΤ News",
-    "source_url": "https://www.ertnews.gr/perifereiakoi-stathmoi/iraklio/kriti-se-katastasi-red-code-logo-tis-kakokairias/",
-    "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/11/xania-kakokairia-argos-scaled.jpg",
-    "published_at": "2026-12-26T18:03:31.559944"
   }
 ]
