@@ -1,5 +1,17 @@
 [
   {
+    "id": 301,
+    "title": "Μοίρες: Διπλή παράσυρση γυναικών από οχήματα στο κέντρο της πόλης",
+    "slug": "moires-dipli-parasyrsi-pezon-gynaikon",
+    "summary": "Αναστάτωση προκλήθηκε στις Μοίρες Κρήτης μετά από δύο ξεχωριστά περιστατικά παράσυρσης γυναικών από οχήματα στο κέντρο της πόλης.",
+    "content_html": "<p>Σοβαρό περιστατικό αναστάτωσε το μεσημέρι της Πέμπτης το κέντρο των Μοιρών στην Κρήτη, καθώς σημειώθηκαν δύο διαδοχικές παρασυρσεις πεζών. Δύο γυναίκες τραυματίστηκαν έπειτα από παράσυρσή τους από διαφορετικά οχήματα, στο ύψος της Παγκρήτιας Τράπεζας.</p><p>Στο σημείο επικράτησε αναστάτωση από τους περαστικούς, ενώ άμεσα ειδοποιήθηκαν και έσπευσαν ασθενοφόρα του ΕΚΑΒ για να προσφέρουν τις πρώτες βοήθειες στις τραυματισμένες γυναίκες και να τις μεταφέρουν στο νοσοκομείο. Οι αρχές διενεργούν προανάκριση για να διευκρινίσουν τις συνθήκες κάτω από τις οποίες συνέβησαν τα δύο περιστατικά.</p>",
+    "category": "Κρήτη",
+    "source_name": "Zarpa News",
+    "source_url": "https://www.zarpanews.gr/kriti-dipli-parasyrsi-pezon-sto-kentro-ton-moiron-dyo-gynaikes-traymatistikan/",
+    "image_url": "https://www.zarpanews.gr/wp-content/uploads/2022/10/pagnh-768x408.jpg",
+    "published_at": "2026-12-31T20:01:51.756689"
+  },
+  {
     "id": 302,
     "title": "Σταθερές τιμές στο ρεύμα για τον Ιανουάριο του 2027 παρά τις αυξήσεις στη χονδρεμπορική",
     "slug": "ametavlites-times-sto-reyma-ianouarios-2027",
@@ -3586,17 +3598,5 @@
     "source_url": "https://www.naftemporiki.gr/society/2209849/agria-katadioxi-sto-kentro-tis-athinas-3-traymaties-astynomikoi-pyrovolisan-sta-lasticha-gia-na-akinitopoiisoyn-to-i-ch/?utm_source=rss&utm_medium=rss&utm_campaign=agria-katadioxi-sto-kentro-tis-athinas-3-traymaties-astynomikoi-pyrovolisan-sta-lasticha-gia-na-akinitopoiisoyn-to-i-ch",
     "image_url": "",
     "published_at": "2026-12-30T11:13:51.998322"
-  },
-  {
-    "id": 308,
-    "title": "Κόκκινα δάνεια: Νέο πλαίσιο από το 2027 με πλαφόν στις προκαταβολές και αυστηρά πρόστιμα για τους servicers",
-    "slug": "kokkina-daneia-neo-plaisio-apo-to-2027",
-    "summary": "Σημαντικές αλλαγές στο τοπίο των κόκκινων δανείων φέρνει νέο νομοθετικό πλαίσιο από το 2027, προβλέποντας πλαφόν 15% στις προκαταβολές, εξάμηνη προθεσμία διαπραγματεύσεων και αυστηρές κυρώσεις.",
-    "content_html": "<p>Νέο αυστηρότερο πλαίσιο για τη διαχείριση των κόκκινων δανείων αναμένεται να τεθεί σε εφαρμογή από το 2027, με βασικό στόχο την καλύτερη προστασία των πολιτών και τον περιορισμό των καταχρηστικών πρακτικών από τις τράπεζες και τις εταιρείες διαχείρισης απαιτήσεων (servicers).</p><p>Σύμφωνα με τις προβλέψεις της νέας νομοθεσίας, θεσπίζεται πλαφόν 15% στις προκαταβολές που ζητούνται για τις ρυθμίσεις, ενώ καθορίζεται αυστηρή προθεσμία έξι μηνών για την ολοκλήρωση των διμερών διαπραγματεύσεων. Παράλληλα, προβλέπονται τσουχτερά πρόστιμα για τους servicers που δεν τηρούν τις προβλεπόμενες διαδικασίες και διαφάνεια στις συναλλαγές τους με τους δανειολήπτες.</p>",
-    "category": "Ελλάδα",
-    "source_name": "ΕΡΤ News",
-    "source_url": "https://www.ertnews.gr/eidiseis/kokkina-daneia-ti-allazei-apo-to-2027-plafon-15-stis-prokatavoles-prothesmia-eksi-minon-kai-prostima-stous-servicers/",
-    "image_url": "https://www.ertnews.gr/wp-content/uploads/2026/10/xrima.jpg",
-    "published_at": "2026-12-30T11:12:53.900786"
   }
 ]
